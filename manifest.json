@@ -1,0 +1,14 @@
+{
+  "version": "0.1.0",
+  "provider_type": "domainchief-dns",
+  "access_provider_type": "domainchief-dns",
+  "capability": "dns",
+  "protocol_version": 4,
+  "binary": "domainchief-dns.exe",
+  "icon": "icon.svg",
+  "usages": [
+    "dns"
+  ],
+  "display_name_key": "plugin.domainchief-dns.name",
+  "description": "ACME DNS-01 via Domain Chief."
+}

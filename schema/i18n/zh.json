@@ -1,0 +1,7 @@
+{
+  "plugin.domainchief-dns.name": "Domain Chief",
+  "plugin.domainchief-dns.description": "通过 Domain Chief 完成 ACME DNS-01 验证。",
+  "plugin.domainchief-dns.access.apiToken": "API 令牌",
+  "plugin.domainchief-dns.config.teamSlug": "团队 标识",
+  "plugin.domainchief-dns.config.httpTimeout": "HTTP 超时"
+}

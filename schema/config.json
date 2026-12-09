@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "domainchief-dns",
+  "category": "apply",
+  "schema": {
+    "columns": [
+      {
+        "name": "teamSlug",
+        "valueType": "text",
+        "labelKey": "plugin.domainchief-dns.config.teamSlug"
+      },
+      {
+        "name": "httpTimeout",
+        "valueType": "number",
+        "labelKey": "plugin.domainchief-dns.config.httpTimeout"
+      }
+    ]
+  }
+}

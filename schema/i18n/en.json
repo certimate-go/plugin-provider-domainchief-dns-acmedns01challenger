@@ -1,0 +1,7 @@
+{
+  "plugin.domainchief-dns.name": "Domain Chief",
+  "plugin.domainchief-dns.description": "ACME DNS-01 via Domain Chief.",
+  "plugin.domainchief-dns.access.apiToken": "API token",
+  "plugin.domainchief-dns.config.teamSlug": "Team slug",
+  "plugin.domainchief-dns.config.httpTimeout": "API request timeout in seconds"
+}

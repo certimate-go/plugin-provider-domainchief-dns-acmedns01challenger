@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "domainchief-dns",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "apiToken",
+        "valueType": "secret",
+        "labelKey": "plugin.domainchief-dns.access.apiToken",
+        "secret": true,
+        "required": true
+      }
+    ]
+  }
+}
